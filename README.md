@@ -16,6 +16,8 @@ and stops to ask before anything risky.
 
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Safety](#safety-first) · [Architecture](docs/architecture.md) · [Roadmap](#roadmap)
 
+**[中文说明](README.zh-CN.md)**
+
 </div>
 
 ---
